@@ -22,7 +22,12 @@ python3 mobile_linux_search.py device_name online_search_boolean
 The `device name` can be a string of any length and doesn't need to be between quotes or double quotes. The `online_search_boolean` is a boolean (i.e., `true` or `false`) determining whether the tool will search for its results online (if `true`) or not (if `false`).
 ### 2. Features
 The tool encompasses the following steps:
-TO_BE_WRITTEN
+1. Internet connection test;
+2. Fetching data from the official websites or checking whether there are previously stored local files with the data
+3. Checking what the best options for each OS alternative are;
+4. Filters the given device name string from among the best options;
+5. Outputs a dictionary with the best options that fit the string;
+6. Stores the results on local files for further use;
 
 It searches for the best matches from among:
 1. Mobian;
