@@ -1,11 +1,29 @@
 ## Mobile Linux Search Tool
 ### Table of Contents
-1. [Overview](#1-overview)
-2. [Features](#2-features)
-3. [Built With](#3-built-with)
-4. [Contact](#4-contact)
-5. [Acknowledgements](#5-acknowledgements)
-### 1. Overview
+1. [The Problem](#1-the-problem)
+2. [Discovery](#2-discovery)
+3. [Exploration](#3-exploration)
+4. [The Solution](#4-the-solution)
+    1. [Overview](#41-overview)
+    2. [Features](#42-features)
+    3. [Built With](#43-built-with)
+5. [Contact](#5-contact)
+6. [Acknowledgements](#6-acknowledgements)
+### 1. The Problem
+Telemetry, fingerprinting, limitations on what you can install on and remove from your device, surveillance, bloatware, spyware, and who-knows-what-else is done to your device and to your privacy by the operating system installed on it.
+
+To an average person, all this might go unnoticed. But if you're at least a slightly more advanced user, or if you're just a little bit more worried about your privacy, you've already noticed that Big Tech has their eyes and ears all over your data, and their hands tightly gripping on your device and limiting what you can do with it.
+### 2. Discovery
+As one might imagine, recovering one's privacy from Big Tech and setting one's device free are no easy tasks, and there's no single solution for the matter.
+
+You might 'root' your device, but that raises a lot of red flags on your device for the Big Tech who 'owns' the operating system, which may increase monitoring on it. Also, 'rooting' doesn't really allow you to recover your data privacy, for the source code is still largely closed source. And although you can do more stuff with a 'rooted' device, it still doesn't allow you to set the system free from the influence of its 'owner'.
+
+A better option would be to change the operaing system itself to a better one. TO BE CONTINUED
+### 3. Exploration
+TO BE WRITTEN
+### 4. The Solution
+TO BE WRITTEN
+#### 4.1. Overview
 If you ever got tired of being under constant big tech surveillance, a great device to have is a De-Googled phone (an umbrella term for a phone that's not under heavy influence from Google and other big tech companies).
 
 The problem is that current development of operating systems compatible with such devices takes a long time mainly due to the hardware manufacturers' lack of collaboration.
@@ -20,7 +38,7 @@ Usage is as follows:
 python3 mobile_linux_search.py device_name online_search_boolean
 ```
 The `device name` can be a string of any length and doesn't need to be between quotes or double quotes. The `online_search_boolean` is a boolean (i.e., `true` or `false`) determining whether the tool will search for its results online (if `true`) or not (if `false`).
-### 2. Features
+#### 4.2. Features
 The tool encompasses the following steps:
 1. Internet connection test;
 2. Fetching data from the official websites or checking whether there are previously stored local files with the data
@@ -39,7 +57,7 @@ It searches for the best matches from among:
 7. Lineage OS;
 8. Graphene OS;
 9. /e/ OS;
-### 3. Built With
+#### 4.3. Built With
 This project was built with Python. The third-party libraries and packages are:
 1. requests (open source);
 2. pandas (open source);
@@ -49,7 +67,7 @@ This project was built with Python. The third-party libraries and packages are:
 6. json (open source);
 
 It should work well with Python 3.8 and above.
-### 4. Contact
+### 5. Contact
 You can find contact information [here](https://rchash.github.io/rc-portfolio.github.io/).
-### 5. Acknowledgements
+### 6. Acknowledgements
 None.
