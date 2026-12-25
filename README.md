@@ -34,13 +34,13 @@ Another problem is that current development of operating systems compatible with
 
 Given this and the myriad of different hardware pieces mobile devices use out there, it's fair to say that it's difficult to find a mobile device OS that's compatible with your device. Not necessarily because there are few initiatives of the sort, but because they vary their focus on different devices (so that they can make effective progress) and the information regarding their compatibility is often times hard to find.
 
-If you'd like to figure out which of these TO BE CONTINUED
+If you'd like to figure out which of these is compatible to your device, it would likely take you a few hours to go through the relevant pages of each of these 9 operating systems in order to understand which ones would be a good fit. If you are to do this every now and then to new mobile devices or simply to check whether there's been progress in the development of compatibility to your specific device, it would consume a lot of time and effort just to check on the compatibility.
 ### 4. The Solution
-TO BE WRITTEN
+A great way to reduce that time to a few minutes per attempt is having your computer do the heavy lifting for you. This can easily be done with a bit of web scraping and data organization.
 #### 4.1. Overview
 If you ever got tired of being under constant big tech surveillance, a great device to have is a De-Googled phone (an umbrella term for a phone that's not under heavy influence from Google and other big tech companies).
 
-This is a CLI tool for searching the most likely best Linux-based OS for your mobile device. It searches either online or offline (if you've already made an online search) for the best matches for a given device name.
+This is a CLI tool for searching the most likely best Linux-based OS for your mobile device. It searches either online or offline (if you've already made an online search before on this device) for the best matches for a given device name.
 
 Usage is as follows:
 ```bash
