@@ -10,25 +10,35 @@
 5. [Contact](#5-contact)
 6. [Acknowledgements](#6-acknowledgements)
 ### 1. The Problem
-Telemetry, fingerprinting, limitations on what you can install on and remove from your device, surveillance, bloatware, spyware, and who-knows-what-else is done to your device and to your privacy by the operating system installed on it.
+Telemetry, fingerprinting, limitations on what you can install on and remove from your mobile device, surveillance, bloatware, spyware, and who-knows-what-else is done to your mobile device and to your privacy by the operating system installed on it.
 
 To an average person, all this might go unnoticed. But if you're at least a slightly more advanced user, or if you're just a little bit more worried about your privacy, you've already noticed that Big Tech has their eyes and ears all over your data, and their hands tightly gripping on your device and limiting what you can do with it.
 ### 2. Discovery
-As one might imagine, recovering one's privacy from Big Tech and setting one's device free are no easy tasks, and there's no single solution for the matter.
+As one might imagine, recovering one's privacy from Big Tech and setting one's mobile device free are no easy tasks, and there's no single solution for the matter.
 
-You might 'root' your device, but that raises a lot of red flags on your device for the Big Tech who 'owns' the operating system, which may increase monitoring on it. Also, 'rooting' doesn't really allow you to recover your data privacy, for the source code is still largely closed source. And although you can do more stuff with a 'rooted' device, it still doesn't allow you to set the system free from the influence of its 'owner'.
+You might 'root' your mobile device, but that raises a lot of red flags on your mobile device for the Big Tech who 'owns' the operating system, which may increase monitoring on it. Also, 'rooting' doesn't really allow you to recover your data privacy, for the source code is still largely closed source. And although you can do more stuff with a 'rooted' mobile device, it still doesn't allow you to set the system free from the influence of its 'owner'.
 
-A better option would be to change the operaing system itself to a better one. TO BE CONTINUED
+A better option would be to change the operaing system itself to a better one. This way, you'd greatly remove most of the problems mentioned above. The problem is how. Of course, building an OS from the ground up is unfeasible for most mortals and requires a great deal of effort and time that most people don't have available.
+
+Therefore, the remaining option is to find a suitable OS that could substitute the on on your mobile device.
 ### 3. Exploration
-TO BE WRITTEN
+As it turns out, there are many initiatives aiming to do just that in one way or another: building an operating system for mobile devices independently from Big Techs. Some of them need to be filtered out, though, and there are many reasons for that:
+1. Some are simply no longer maintained (such as LineOS);
+2. Some are fairly closed source and are basically a different flavor of Android (such as Replicant and CalyxOS);
+3. Some don't have any information on their compatibility (such as PureOS/Librem), which is a show-stopper, as not caring for compatibility is a sign of not caring for the privacy enthusiasts;
+4. Some are too cryptic about their compatibilities (such as Arch Linux ARM and Tizen OS);
+
+This leaves us with a reasonable short list of about 9 different operating systems (see below).
+
+Another problem is that current development of operating systems compatible with mobile devices takes a long time. This is mainly due to the hardware manufacturers' lack of collaboration (not unlike the desktop's case, but this one is far older and, therefore, with more and better compatibility breakthroughs).
+
+Given this and the myriad of different hardware pieces mobile devices use out there, it's fair to say that it's difficult to find a mobile device OS that's compatible with your device. Not necessarily because there are few initiatives of the sort, but because they vary their focus on different devices (so that they can make effective progress) and the information regarding their compatibility is often times hard to find.
+
+If you'd like to figure out which of these TO BE CONTINUED
 ### 4. The Solution
 TO BE WRITTEN
 #### 4.1. Overview
 If you ever got tired of being under constant big tech surveillance, a great device to have is a De-Googled phone (an umbrella term for a phone that's not under heavy influence from Google and other big tech companies).
-
-The problem is that current development of operating systems compatible with such devices takes a long time mainly due to the hardware manufacturers' lack of collaboration.
-
-Given this and the myriad of different hardware pieces devices use out there, it's fair to say that it's difficult to find a mobile phone OS that's compatible with your device. Not necessarily because there are few initiatives of the sort, but because they vary their focus on different devices (so that they can make effective progress) and the information regarding their compatibility is often times hard to find.
 
 This is a CLI tool for searching the most likely best Linux-based OS for your mobile device. It searches either online or offline (if you've already made an online search) for the best matches for a given device name.
 
